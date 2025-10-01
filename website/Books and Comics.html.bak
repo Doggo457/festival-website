@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en-gb">
+
+<head>
+<meta charset="UTF-8">
+<meta name="description" content="Info for the international Falkirk arts festival">
+<meta name="keywords" content="HTML,CSS,festival">
+<meta name="author" content="Callum challinor">
+  
+<!-- For responsive web design-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Insert title for page that displays on browser tab-->
+<title>Books and Comics</title>
+
+<link rel="stylesheet" href="css/template.css">
+
+</head>
+
+<body>
+<!--HTML 5 comes with structural tags other than <div> to divide up page e.g. header, main, nav, article, section, aside, footer-->
+
+<!-- structural tags and content goes here-->
+<main>
+
+<header></header>
+
+<!-- navigation menu list goes in here-->
+<nav>
+<ul class="menulist"> 
+
+  <li class="menulist"><a href="Home.html">The international Falkirk arts festival</a></li>
+
+  <li class="menulist"><a href="Local Area and facilities.html">Local Area and facilities</a></li>  
+
+  <li class="dropdown"><a href="Festival Info.html" class="dropbtn">Festival Info</a> 
+
+    <!--div for dropdown-->  
+
+    <div class="dropdown-content"> 
+
+      <a href="Books and Comics.html">Books and Comics</a> 
+
+      <a href="Film and sci-fi.html">Film and sci-fi</a> 
+
+      <a href="Music.html">Music</a> 
+	  
+	  <a href="Comedy.html">Comedy</a>
+
+    </div>
+
+
+
+</ul> 
+</nav>
+
+<!-- main content goes here-->
+<article>
+<h3>
+DeadPool
+</h3>
+<p>
+The creators of Deadpool Fabian Nicieza and Rob Liefeld will be present at the comic book stall
+during the event and will be meeting fans and signing so a great chance to meet the people behind deadpool.
+</p>
+<img src="images/deadpool.jpeg" alt="Logo" width="350px" height="350px" align=center">
+<h3>
+The Hunger Games
+</h3>
+<p>
+Suzanne Collins, the author of hunger games will be a the book stall signing and greating fans if you a fan of
+the hunger games show or books now is a great time to meet the brains behind the madness.
+</p>
+<img src="images/The_Hunger_Games_cover.jpeg" alt="Logo" width="350px" height="350px" align=center">
+</article>
+
+<footer>
+
+<h3>
+@Created by callum challinor
+<img src="images/154079_6041276_1143410_9b144b7a_image.png" alt="Logo" width="40px" height="40px" align=center">
+</h3>
+</p>
+</footer>
+
+</main>
+
+</body>
+</html>
